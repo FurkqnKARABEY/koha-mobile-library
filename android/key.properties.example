@@ -1,0 +1,4 @@
+storeFile=C:/path/to/koha-mobile-upload-keystore.jks
+storePassword=replace_with_local_password
+keyAlias=replace_with_local_alias
+keyPassword=replace_with_local_key_password

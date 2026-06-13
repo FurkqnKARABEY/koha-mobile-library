@@ -1,0 +1,17 @@
+[
+  {
+    "id": "n1",
+    "type": "return_reminder",
+    "title": "Return Reminder",
+    "message": "“Clean Code” is due soon. Please return or renew on time.",
+    "createdAt": "2026-05-30T08:00:00.000Z"
+  },
+  {
+    "id": "n2",
+    "type": "overdue",
+    "title": "Overdue Notice",
+    "message": "“Design Patterns” is overdue. Please return it as soon as possible.",
+    "createdAt": "2026-05-29T08:00:00.000Z"
+  }
+]
+

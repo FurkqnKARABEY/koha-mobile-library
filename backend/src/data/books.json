@@ -1,0 +1,63 @@
+[
+  {
+    "id": "b1",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isbn": "9780132350884",
+    "publisher": "Prentice Hall",
+    "year": 2008,
+    "shelfCode": "CS-005",
+    "location": "Main Library - 2nd Floor",
+    "availabilityStatus": "Available",
+    "copyCount": 3
+  },
+  {
+    "id": "b2",
+    "title": "Design Patterns",
+    "author": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+    "isbn": "9780201633610",
+    "publisher": "Addison-Wesley",
+    "year": 1994,
+    "shelfCode": "CS-020",
+    "location": "Main Library - 2nd Floor",
+    "availabilityStatus": "Limited",
+    "copyCount": 1
+  },
+  {
+    "id": "b3",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "isbn": "9780262046305",
+    "publisher": "MIT Press",
+    "year": 2022,
+    "shelfCode": "CS-030",
+    "location": "Main Library - 1st Floor",
+    "availabilityStatus": "Checked out",
+    "copyCount": 2
+  },
+  {
+    "id": "b4",
+    "title": "Flutter in Action",
+    "author": "Eric Windmill",
+    "isbn": "9781617296147",
+    "publisher": "Manning",
+    "year": 2020,
+    "shelfCode": "MOB-010",
+    "location": "Engineering Library - Shelf A3",
+    "availabilityStatus": "Available",
+    "copyCount": 4
+  },
+  {
+    "id": "b5",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt, David Thomas",
+    "isbn": "9780135957059",
+    "publisher": "Addison-Wesley",
+    "year": 2019,
+    "shelfCode": "CS-008",
+    "location": "Main Library - 2nd Floor",
+    "availabilityStatus": "Available",
+    "copyCount": 2
+  }
+]
+
